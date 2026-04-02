@@ -1,5 +1,5 @@
 # Market Landscape & Recent News Integration
-
+![Cupcake Market](https://github.com/user-attachments/assets/2a21ff04-0428-47bc-990d-b26370107a6a)
 
 **Major Industry Shifts in 2025–2026**
 
